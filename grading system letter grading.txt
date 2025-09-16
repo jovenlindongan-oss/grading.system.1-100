@@ -1,0 +1,59 @@
+#include <stdio.h>
+
+int main() {
+    char completeName[50];
+    char section[10];
+    int age;
+    int grade;
+
+    // Input name
+    printf("Enter your complete name: ");
+    fgets(completeName, sizeof(completeName), stdin);
+
+    // Input section
+    printf("Enter your section: ");
+    fgets(section, sizeof(section), stdin);
+
+    // Input age
+    printf("Enter your age: ");
+    scanf("%d", &age);
+
+    // Input grade
+    printf("Enter your grade (0-100): ");
+    scanf("%d", &grade);
+
+    printf("\n");
+    printf("----- User Information -----\n");
+    printf("\n");
+    
+
+    // Output user info
+    printf("Name: %s", completeName);
+    printf("Section: %s", section);
+    printf("Age: %d\n", age);
+    printf("Your score: %d", grade);
+    printf("\n"); 
+
+    // Decision making based on age
+    if (grade >= 90) {
+        printf("Grade: A+!\n");
+    } else if (grade >= 85) {
+        printf("Grade: A!\n");
+    } else if (grade >= 80) {
+        printf("Grade: B+!\n");
+    } else if (grade >= 75) {
+        printf("Grade: B-!\n");
+    } else if (grade >= 70) {
+        printf("Grade: C+!\n");
+    } else if (grade >= 65) {
+        printf("Grade: C!\n");
+    } else if (grade >= 60) {
+        printf("Grade: C-!\n");
+    } else {
+        printf("Grade: F\n");
+    }
+
+
+
+    return 0;
+}
